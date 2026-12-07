@@ -11,7 +11,7 @@ Latest issue update: 2026-08-03
 - Open issues: 19
 - Closed issues: 14
 - Heuristic close candidates: 4
-- Open issues not updated in 180+ days: 9
+- Open issues not updated in 180+ days: 10
 
 ## Heuristic Close Candidates
 
@@ -63,6 +63,7 @@ These are not automatic close decisions. They are issues whose thread text looks
 | [#67](https://github.com/EmperorPinguin/Civ6-mod/issues/67) isssue | 2024-10-15 | 3 | I'm using a translation, so the text is unstable. ・I can't upgrade my bomber to a jet bomber ・The Light Cavalry promotion tree is not connected, some... |
 | [#96](https://github.com/EmperorPinguin/Civ6-mod/issues/96) No image for Man-At-Arms | 2025-10-21 | 1 |  |
 | [#101](https://github.com/EmperorPinguin/Civ6-mod/issues/101) Desert folklore, Dance of Aurora in the holy site of the Khmer | 2026-01-31 | 1 | In this case，the holy site seems to provide +6 food rather than +2，+2 is for the neighboring river，and +4 for 4 neighboring desert tiles. This error... |
+| [#104](https://github.com/EmperorPinguin/Civ6-mod/issues/104) Question: preferred approach for district trade route yields? | 2026-06-04 | 2 | I’ve been testing district trade-route yields in Civ6-mod and found a working proof of concept, but I wanted to ask which direction you would prefer... |
 
 ## Open Issue Inventory
 
