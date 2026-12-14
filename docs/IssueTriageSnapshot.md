@@ -11,7 +11,7 @@ Latest issue update: 2026-08-03
 - Open issues: 19
 - Closed issues: 14
 - Heuristic close candidates: 4
-- Open issues not updated in 180+ days: 9
+- Open issues not updated in 180+ days: 14
 
 ## Heuristic Close Candidates
 
@@ -54,15 +54,20 @@ These are not automatic close decisions. They are issues whose thread text looks
 
 | Issue | Updated | Comments | Summary |
 | --- | --- | --- | --- |
+| [#7](https://github.com/EmperorPinguin/Civ6-mod/issues/7) Couple of issues | 2026-06-16 | 15 | I like the concept of Civ6 in Unciv so gave it a good try. What I found: - can't build roads on woods/jungle, but those will be built (by traders in... |
+| [#8](https://github.com/EmperorPinguin/Civ6-mod/issues/8) Can you translate the civ6 mod? | 2026-06-16 | 6 | can you translate civ6 mod to Indonesian language?. I can help you to translate bahasa Indonesia |
+| [#12](https://github.com/EmperorPinguin/Civ6-mod/issues/12) I have some question | 2026-06-16 | 4 | - how the envoy works in this mod? is i just have to put them in my city? i tried to give them to city states but they all just stucking on their ter... |
 | [#13](https://github.com/EmperorPinguin/Civ6-mod/issues/13) Production on districts keeps stopping | 2022-11-04 | 4 | At first this isn't really an issue, but as the game goes on production on districts seem to stop randomly (but frequently) so I have to go back into... |
 | [#19](https://github.com/EmperorPinguin/Civ6-mod/issues/19) Hello | 2022-11-22 | 2 | What about translation. I would really like to see the Russian language in this fashion, thanks in advance |
 | [#20](https://github.com/EmperorPinguin/Civ6-mod/issues/20) Mod errors | 2022-11-22 | 1 | Catapult obsoletes at tech Military Engineering, and therefore Metal Casting for its upgrade Bombard may not yet be researched! Domrey obsoletes at t... |
 | [#49](https://github.com/EmperorPinguin/Civ6-mod/issues/49) Question  | 2023-01-31 | 1 | Good afternoon. The question will arise, does the melee unit type in this mod have an attack bonus against the anti-cavalry unit type? in the civilop... |
+| [#50](https://github.com/EmperorPinguin/Civ6-mod/issues/50) Policies | 2026-06-16 | 4 | Hi, how are you? Love your Mod but have a problem. I can't use policies and I don't know why. Can you help me? |
 | [#52](https://github.com/EmperorPinguin/Civ6-mod/issues/52) Question | 2023-11-26 | 2 | How the value of strength improvement in unitPromotions.json been calculated actually ? What I mean is how you get these values like +33%, +67% becau... |
 | [#54](https://github.com/EmperorPinguin/Civ6-mod/issues/54) Change the tiles graphics | 2025-06-02 | 6 | Because I cannot see the I cannot understand the graphics the graphics looks like 10 bits |
 | [#67](https://github.com/EmperorPinguin/Civ6-mod/issues/67) isssue | 2024-10-15 | 3 | I'm using a translation, so the text is unstable. ・I can't upgrade my bomber to a jet bomber ・The Light Cavalry promotion tree is not connected, some... |
 | [#96](https://github.com/EmperorPinguin/Civ6-mod/issues/96) No image for Man-At-Arms | 2025-10-21 | 1 |  |
 | [#101](https://github.com/EmperorPinguin/Civ6-mod/issues/101) Desert folklore, Dance of Aurora in the holy site of the Khmer | 2026-01-31 | 1 | In this case，the holy site seems to provide +6 food rather than +2，+2 is for the neighboring river，and +4 for 4 neighboring desert tiles. This error... |
+| [#104](https://github.com/EmperorPinguin/Civ6-mod/issues/104) Question: preferred approach for district trade route yields? | 2026-06-04 | 2 | I’ve been testing district trade-route yields in Civ6-mod and found a working proof of concept, but I wanted to ask which direction you would prefer... |
 
 ## Open Issue Inventory
 
